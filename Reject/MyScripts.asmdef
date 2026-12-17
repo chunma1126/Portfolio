@@ -1,0 +1,38 @@
+{
+    "name": "MyScripts",
+    "rootNamespace": "",
+    "references": [
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:4307f53044263cf4b835bd812fc161a4",
+        "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+        "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+        "GUID:15fc0a57446b3144c949da3e2b9737a9",
+        "GUID:b7e5c2a41f0d4e3b9c8a7f6d5e4c3b2a",
+        "GUID:cf414061cae3a954baf92763590f3127",
+        "GUID:84651a3751eca9349aac36a66bba901b",
+        "GUID:c8f3a1b26d5e4f0a9b8c7d6e5f4a3b21",
+        "GUID:a1c4e7b209d84f3a8b6c5d2e1f0a9b8c",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:33661e06c33d31b4c9223810bf503247",
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc",
+        "GUID:08b38f39e2d9e594389b7a4cf4c2c338",
+        "GUID:4f682e06dbb3e624faedad9cc27106cc",
+        "GUID:43d7d8c193cc41242b16401e5ff06c7e",
+        "GUID:029c1c1b674aaae47a6841a0b89ad80e",
+        "GUID:68765d262e2128e4ab49c983f3411946",
+        "GUID:72d1fea872bd7a449bf3818f2b0a6708"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "DOTween.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

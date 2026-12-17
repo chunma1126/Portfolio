@@ -1,0 +1,20 @@
+public enum GameEventType
+{
+    None,
+    ItemUnGrab,
+    ItemBeforePush,
+    ChannelMainChange,
+    NpcDialogueEnd,
+    InspectionStart,
+    NpcClear,
+    PhoneDialogueEnd,
+    PhoneSkip,
+    MonitorCancel,
+    InspectionWindowOpen,
+    PhoneIncomingCancel,
+    RadioFirstPlay,
+    PlayerHandClear,
+    FocusBoard,
+    JudgmentDialogueEnd,
+    JudgmentUnlock
+}

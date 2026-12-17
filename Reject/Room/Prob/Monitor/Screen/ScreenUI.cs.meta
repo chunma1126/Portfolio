@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 4bc9a19b825be1748a63eb30f75b9d7f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - eventSystem: {instanceID: 0}
+  - onPointerHover: {instanceID: 0}
+  - onPointerClick: {fileID: 11400000, guid: 314df67b493d5c84a98dfe7c576a3e68, type: 2}
+  - onPointerExit: {instanceID: 0}
+  - onPointerBeginDrag: {fileID: 11400000, guid: 203c3d9dbcd35144d81324765e2b0227, type: 2}
+  - onPointerDrag: {instanceID: 0}
+  - onPointerEndDrag: {instanceID: 0}
+  - onPointerDown: {instanceID: 0}
+  - onPointerUp: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

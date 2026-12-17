@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 10c2a7a612b5411db30cf5bf38539e7c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - onClickEvent: {fileID: 11400000, guid: b834facc97a5a53449517f788d54aa46, type: 2}
+  - background: {instanceID: 0}
+  - monitorWindow: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
